@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="متجر تدريبي تفاعلي لتعليم تطوير الويب">
+    <title>🛒 المتجر التدريبي التفاعلي</title>
+    
+    <!-- Font Awesome للأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- الخطوط -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- الأنماط الرئيسية -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- الأنماط المخصصة كاحتياطي -->
+    <style>
+        /* سيتم شرحها لاحقًا */
+    </style>
+</head>
+<body>
+    <!-- هيكل الصفحة الرئيسي -->
+    <div class="container">
+        <!-- الرأس -->
+        <header class="header">
+            <div class="logo-section">
+                <h1 class="logo">
+                    <i class="fas fa-store"></i>
+                    المتجر التدريبي
+                </h1>
+                <p class="tagline">تجربة تسوق تفاعلية لتعليم البرمجة</p>
+            </div>
+            
+            <div class="cart-summary">
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <div class="cart-info">
+                    <span class="total-text">الإجمالي:</span>
+                    <span class="total-amount" id="headerTotal">0$</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- قسم التصفية والبحث -->
+        <section class="filters-section">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="ابحث عن منتج...">
+                <i class="fas fa-search"></i>
+            </div>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="price-low">الأقل سعرًا</button>
+                <button class="filter-btn" data-filter="price-high">الأعلى سعرًا</button>
+            </div>
+        </section>
+
+        <!-- المنتجات -->
+        <main class="main-content">
+            <section class="products-section">
+                <h2 class="section-title">
+                    <i class="fas fa-boxes"></i>
+                    منتجاتنا
+                </h2>
+                
+                <div class="products-grid" id="productsGrid">
+                    <!-- سيتم إضافة المنتجات ديناميكيًا -->
+                </div>
+            </section>
+
+            <!-- السلة -->
+            <aside class="cart-section">
+                <div class="cart-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-shopping-basket"></i>
+                        سلة التسوق
+                    </h2>
+                    <button class="clear-cart-btn" id="clearCart">
+                        <i class="fas fa-trash"></i>
+                        تفريغ السلة
+                    </button>
+                </div>
+                
+                <div class="cart-body">
+                    <div class="cart-items" id="cartItems">
+                        <div class="empty-cart-message">
+                            <i class="fas fa-shopping-cart"></i>
+                            <p>سلة التسوق فارغة</p>
+                            <p>ابدأ بإضافة بعض المنتجات</p>
+                        </div>
+                    </div>
+                    
+                    <div class="cart-summary-details">
+                        <div class="summary-row">
+                            <span>عدد المنتجات:</span>
+                            <span id="itemsCount">0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>المجموع الجزئي:</span>
+                            <span id="subtotal">0$</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>الضريبة (10%):</span>
+                            <span id="tax">0$</span>
+                        </div>
+                        <div class="summary-row total-row">
+                            <span>الإجمالي النهائي:</span>
+                            <span id="finalTotal">0$</span>
+                        </div>
+                        
+                        <button class="checkout-btn" id="checkoutBtn">
+                            <i class="fas fa-credit-card"></i>
+                            إتمام الشراء
+                        </button>
+                        
+                        <div class="success-message" id="successMessage">
+                            <i class="fas fa-check-circle"></i>
+                            <p>تمت عملية الشراء بنجاح!</p>
+                            <p>سيتم توصيل طلبك خلال 2-3 أيام عمل</p>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </main>
+
+        <!-- التذييل -->
+        <footer class="footer">
+            <p>© 2023 المتجر التدريبي - مشروع تعليمي لتطوير الويب</p>
+            <p class="instructions">
+                <i class="fas fa-info-circle"></i>
+                هذا متجر تدريبي، لن يتم خصم أي مبالغ حقيقية
+            </p>
+        </footer>
+    </div>
+
+    <!-- البيانات والمنتجات -->
+    <script>
+        // سيتم نقلها لملف منفصل لاحقًا
+    </script>
+    
+    <!-- JavaScript الرئيسي -->
+    <script src="script.js"></script>
+    
+    <!-- JavaScript محفوظ في الصفحة كاحتياطي -->
+    <script>
+        // سيتم شرحه لاحقًا
+    </script>
+</body>
+</html>
